@@ -1,4 +1,4 @@
-# Variable Declaration
+# Declaration
 
 To declare a variable, use the `let` or `const` keyword, avoid using the `var` keyword.
 
