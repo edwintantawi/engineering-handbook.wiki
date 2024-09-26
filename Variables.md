@@ -1,4 +1,4 @@
-## Declaration
+# Declaration
 
 To declare a variable, use the `let` or `const` keyword, avoid using the `var` keyword.
 
@@ -7,7 +7,7 @@ To declare a variable, use the `let` or `const` keyword, avoid using the `var` k
 
 > 🔵 **Tips**: Always use `const` first when declaring a variable, and change it to `let` only when we want to change the value of the variable to avoid using `let` on a variable that doesn't change. _Let typescript tell us if we need to change it to the _let_ keyword_
 
-## Meaningful Names
+# Meaningful Names
 Choose descriptive names that accurately reflect the **variable's purpose**. This enhances code _readability_ and _maintainability_.
 
 ❌ **Bad**:
