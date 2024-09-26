@@ -10,25 +10,39 @@ To declare a variable, use the `let` or `const` keyword, avoid using the `var` k
 # Meaningful Names
 Choose descriptive names that accurately reflect the **variable's purpose**. This enhances code _readability_ and _maintainability_.
 
+## No Magic Numbers
+
+Often we need to use a value such as a number, maybe at first we know what the number means, but it is necessary to understand it from the reader's perspective and in the future we will very easily forget it.
+
+What can we do? we can extract the value to a **variable** and give it an **appropriate name**.
+
 ❌ **Bad**:
 ```ts
-// What is x, and y?
+// 1. What is y, and why it's 90?
 // The name is unclear and has no meaning to the variable value
-const x = 10;
-const y = 20;
+const x = 90;
 
-// Why apple is 30?
+// 2. What is 86400?
+if(user.creationTime > 86400) {
+  // ...
+}
+
+// 3. Why apple is 30?
 // Variable names do not reflect variable values
 const apple = 30;
 ```
 
 ✅ **Good**
 ```ts
-const dayInSeconds = 86400;
-const isToday = true;
+// 1. We can easily know that 90 is the discount percentage.
+const discountPercentage = 90;
 
-const account = {
-  id: 'xyz',
-  username: 'John Doe',
+// 2. Aha... we know that 86400 is the number of seconds in a day.
+const dayInSeconds = 86400;
+if(payment.creationTime > dayInSeconds) {
+  // ...
 }
+
+// 3. Oh, 30 is the number of apples.
+const numberOfApples = 30;
 ```
