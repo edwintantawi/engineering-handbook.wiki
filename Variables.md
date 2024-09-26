@@ -7,6 +7,29 @@ To declare a variable, use the `let` or `const` keyword, avoid using the `var` k
 
 > 🔵 **Tips**: Always use `const` first when declaring a variable, and change it to `let` only when we want to change the value of the variable to avoid using `let` on a variable that doesn't change. _Let typescript tell us if we need to change it to the _let_ keyword_
 
+## Naming Convention
+### Let
+For the keyword `let` we use the `camelCase` writing format which is marked with a lowercase letter at the beginning, and using an uppercase letter at the beginning of the next word.
+
+❌ **Bad**:
+```ts
+let User = '...';
+let User_Input = '...';
+let usertransactionhistoy = '...';
+```
+
+✅ **Good**
+```ts
+let user = '...';
+let userInput = '...';
+let userTransactionHistory = '...';
+```
+
+### Const
+There are two types of naming uses for the const keyword:
+1. [`SCREAMING_SNAKE_CASE`] If the value is constant and is written directly (_not a reference or calculation from another place that can change_). In this case we use `SCREAMING_SNAKE_CASE`, which is characterized by the use of capital letters on all letters and each word is separated by an underscore "`_`".
+2. [`camelCase`] If it is not included in the first criteria, then we use `camelCase` as in the `let` keyword.
+
 # Meaningful Names
 Choose descriptive names that accurately reflect the **variable's purpose**. This enhances code _readability_ and _maintainability_.
 
