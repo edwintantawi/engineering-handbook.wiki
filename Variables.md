@@ -95,3 +95,23 @@ if(payment.creationTime > dayInSeconds) {
 // 3. Oh, 30 is the number of apples.
 const numberOfApples = 30;
 ```
+
+## Represent Boolean Value
+The **boolean** data type (`true`/`false`) is a data type that will be encountered very often. The way we name boolean variables will reduce the need for readers to think hard to find out the meaning of boolean. There are several approaches we can take:
+
+### Positive Approach
+Always approach from the **positive side** in your naming conventions. This is easier to understand because you are involving booleans, which means thinking about truth. If it is truth by default, there is less friction in thinking and analyzing the variables and values ​​within it.
+
+❌ **Bad**:
+```ts
+const isNotActive = true;
+const shouldNotBeAllowed = false;
+const canNotMakePayment = true;
+```
+
+✅ **Good**
+```ts
+const isActive = false;
+const shouldBeAllowed = true;
+const canMakePayment = false;
+```
