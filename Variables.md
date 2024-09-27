@@ -30,6 +30,32 @@ There are two types of naming uses for the const keyword:
 1. [`SCREAMING_SNAKE_CASE`] If the value is constant and is written directly (_not a reference or calculation from another place that can change_). In this case we use `SCREAMING_SNAKE_CASE`, which is characterized by the use of capital letters on all letters and each word is separated by an underscore "`_`".
 2. [`camelCase`] If it is not included in the first criteria, then we use `camelCase` as in the `let` keyword.
 
+❌ **Bad**:
+```ts
+// 1. The value of PI (3.14) will always remain the same (constant)
+const pi = 3.14;
+
+// 2. The value 'af' will always remain the same (constant)
+const auth_flag_key = 'af';
+
+// 3. The following cannot be said to be constant
+// because its value can change due to references to other places
+const TRANSACTION_STATUS =
+  transactionData.code === '001'
+  ? 'PENDING' : 'COMPLETED';
+```
+
+✅ **Good**
+```ts
+const PI = 3.14;
+
+const AUTH_FLAG_KEY = 'af';
+
+const transactionStatus =
+  transactionData.code === '001'
+  ? 'PENDING' : 'COMPLETED';
+```
+
 # Meaningful Names
 Choose descriptive names that accurately reflect the **variable's purpose**. This enhances code _readability_ and _maintainability_.
 
