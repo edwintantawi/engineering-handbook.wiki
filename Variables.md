@@ -99,6 +99,23 @@ const numberOfApples = 30;
 ## Represent Boolean Value
 The **boolean** data type (`true`/`false`) is a data type that will be encountered very often. The way we name boolean variables will reduce the need for readers to think hard to find out the meaning of boolean. There are several approaches we can take:
 
+### Prefix
+To make it easier for us to name a boolean variable, and to make it easier for readers to know that the variable has a boolean value, it is best to add a prefix such as "`is`", "`has`", "`should`", or "`can`" to the variable name.
+
+❌ **Bad**:
+```ts
+const active = true;
+const reAuthenticate = false;
+const makePayment = true;
+```
+
+✅ **Good**
+```ts
+const isActive = true;
+const shouldReAuthenticate = false;
+const canMakePayment = true;
+```
+
 ### Positive Approach
 Always approach from the **positive side** in your naming conventions. This is easier to understand because you are involving booleans, which means thinking about truth. If it is truth by default, there is less friction in thinking and analyzing the variables and values ​​within it.
 
