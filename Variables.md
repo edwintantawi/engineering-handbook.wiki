@@ -27,8 +27,15 @@ let userTransactionHistory = '...';
 
 ### Const
 There are two types of naming uses for the const keyword:
-1. [`SCREAMING_SNAKE_CASE`] If the value is constant and is written directly (_not a reference or calculation from another place that can change_). In this case we use `SCREAMING_SNAKE_CASE`, which is characterized by the use of capital letters on all letters and each word is separated by an underscore "`_`".
+1. [`SCREAMING_SNAKE_CASE`] If the value is constant and is written directly (_not a reference or calculation from another place that can change_). Characterized by the use of capital letters on all letters and each word is separated by an underscore "`_`".
+   * Static or hardcoded values.
+   * Variables _cannot be changed_ and their _values always be the same at all times_.
+   * If there is a reference to other sources, check again whether the reference is static and will always produce the same value or not.
+   * If there is a calculation, check again whether the reference from the calculation is static and will always produce the same value or not.
+   * There is no condition on the variable (`ternary operator`).
 2. [`camelCase`] If it is not included in the first criteria, then we use `camelCase` as in the `let` keyword.
+   * The value comes from somewhere else.
+   * Variables _can't be changed_ but their _values ​​can be different each time_.
 
 ❌ **Bad**:
 ```ts
@@ -43,6 +50,9 @@ const auth_flag_key = 'af';
 const TRANSACTION_STATUS =
   transactionData.code === '001'
   ? 'PENDING' : 'COMPLETED';
+
+// 4. The value ​​can be different each time.
+const FILTER_QUERY = router.query.filter;
 ```
 
 ✅ **Good**
@@ -54,6 +64,8 @@ const AUTH_FLAG_KEY = 'af';
 const transactionStatus =
   transactionData.code === '001'
   ? 'PENDING' : 'COMPLETED';
+
+const filterQuery = router.query.filter;
 ```
 
 # Meaningful Names
